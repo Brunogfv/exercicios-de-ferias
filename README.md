@@ -7,7 +7,7 @@ independente, com seu próprio README, ordem de assuntos e progresso.
 
 | Trilha | Progresso | Pasta |
 | --- | --- | --- |
-| Python 🐍 | 0 exercícios | [python/](./python) |
+| Python 🐍 | 1 exercício | [python/](./python) |
 | Java ☕ | 0 exercícios | [java/](./java) |
 | JavaScript 🟨 | 0 exercícios | [javascript/](./javascript) |
 
@@ -31,8 +31,11 @@ independente, com seu próprio README, ordem de assuntos e progresso.
 ### Nomes
 
 - Pastas e arquivos em minúsculas, sem acentos ou espaços.
-- Cada exercício em sua própria pasta, numerado com zero à esquerda:
-  `ex001-soma`, `ex002-par-ou-impar`.
+- Cada exercício é numerado com zero à esquerda: `ex001`, `ex002`...
+- Exercício de um arquivo só fica direto na pasta da trilha, em snake_case:
+  `python/ex001_par_impar.py`.
+- Exercício com vários arquivos ganha pasta própria em kebab-case:
+  `python/ex002-calculadora/`.
 - Tópicos numerados na ordem de estudo:
   `01-fundamentos/`, `02-estruturas-de-dados/`.
 

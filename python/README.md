@@ -28,7 +28,7 @@ Status: ⬜ não iniciado · 🟡 em andamento · ✅ concluído
 
 | Exercício | Tópico | Status |
 | --- | --- | --- |
-| _nenhum ainda_ | | |
+| [ex001 - par ou ímpar](./ex001_par_impar.py) | Fundamentos | ✅ |
 
 ## Anotações
 
