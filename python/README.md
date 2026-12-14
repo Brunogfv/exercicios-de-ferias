@@ -20,7 +20,7 @@ Status: ⬜ não iniciado · 🟡 em andamento · ✅ concluído
 | 07 | Orientação a objetos | ⬜ |
 | 08 | Módulos, pacotes e ambientes virtuais | ⬜ |
 | 09 | Bibliotecas (requests, etc.) | ⬜ |
-| 10 | Testes com pytest | ⬜ |
+| 10 | Testes com pytest | 🟡 |
 
 > Ajuste a lista conforme o curso/trilha que estiver seguindo.
 
@@ -28,7 +28,15 @@ Status: ⬜ não iniciado · 🟡 em andamento · ✅ concluído
 
 | Exercício | Tópico | Status |
 | --- | --- | --- |
-| [ex001 - par ou ímpar](./ex001_par_impar.py) | Fundamentos | ✅ |
+| [ex001 - par ou ímpar](./ex001_par_impar.py) ([testes](./test_ex001_par_impar.py)) | Fundamentos | ✅ |
+
+## Testes
+
+Para rodar os testes deste exercício, a partir da raiz do repositório:
+
+```bash
+.venv\Scripts\python -m pytest
+```
 
 ## Anotações
 

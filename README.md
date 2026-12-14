@@ -19,12 +19,26 @@ independente, com seu próprio README, ordem de assuntos e progresso.
 .
 ├── README.md          # este índice
 ├── .gitignore         # regras para Python, Java e Node
+├── requirements-dev.txt  # dependências de desenvolvimento (pytest)
 ├── python/            # trilha Python
 ├── java/              # trilha Java
 ├── javascript/        # trilha JavaScript
 ├── projetos/          # projetos maiores (candidatos a repo próprio)
 └── docs/              # anotações, cheatsheets, links e templates
 ```
+
+## Testes
+
+Os exercícios em Python têm testes com [pytest](https://docs.pytest.org/).
+Para rodar a partir da raiz do repositório:
+
+```bash
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements-dev.txt
+.venv\Scripts\python -m pytest
+```
+
+> No Linux/macOS, use `.venv/bin/python` no lugar de `.venv\Scripts\python`.
 
 ## Convenções
 
