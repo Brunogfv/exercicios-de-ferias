@@ -8,7 +8,7 @@ independente, com seu próprio README, ordem de assuntos e progresso.
 | Trilha | Progresso | Pasta |
 | --- | --- | --- |
 | Python 🐍 | 1 exercício | [python/](./python) |
-| Java ☕ | 0 exercícios | [java/](./java) |
+| Java ☕ | 1 exercício | [java/](./java) |
 | JavaScript 🟨 | 0 exercícios | [javascript/](./javascript) |
 
 > Atualize esta tabela (e o README da trilha) sempre que concluir um exercício.
@@ -21,13 +21,15 @@ independente, com seu próprio README, ordem de assuntos e progresso.
 ├── .gitignore         # regras para Python, Java e Node
 ├── requirements-dev.txt  # dependências de desenvolvimento (pytest)
 ├── python/            # trilha Python
-├── java/              # trilha Java
+├── java/              # trilha Java (projeto Maven)
 ├── javascript/        # trilha JavaScript
 ├── projetos/          # projetos maiores (candidatos a repo próprio)
 └── docs/              # anotações, cheatsheets, links e templates
 ```
 
 ## Testes
+
+### Python — pytest
 
 Os exercícios em Python têm testes com [pytest](https://docs.pytest.org/).
 Para rodar a partir da raiz do repositório:
@@ -40,14 +42,25 @@ python -m venv .venv
 
 > No Linux/macOS, use `.venv/bin/python` no lugar de `.venv\Scripts\python`.
 
+### Java — JUnit 5 (Maven)
+
+Os exercícios em Java ficam em um projeto Maven com testes em JUnit 5.
+Com JDK 17+ e Maven instalados, rode a partir da raiz do repositório:
+
+```bash
+mvn -f java/pom.xml test
+```
+
 ## Convenções
 
 ### Nomes
 
 - Pastas e arquivos em minúsculas, sem acentos ou espaços.
 - Cada exercício é numerado com zero à esquerda: `ex001`, `ex002`...
-- Exercício de um arquivo só fica direto na pasta da trilha, em snake_case:
-  `python/ex001_par_impar.py`.
+- Em Python, exercício de um arquivo só fica direto na pasta da trilha, em
+  snake_case: `python/ex001_par_impar.py`.
+- Em Java, o projeto segue o layout Maven: código em `java/src/main/java/` e
+  testes em `java/src/test/java/`.
 - Exercício com vários arquivos ganha pasta própria em kebab-case:
   `python/ex002-calculadora/`.
 - Tópicos numerados na ordem de estudo:

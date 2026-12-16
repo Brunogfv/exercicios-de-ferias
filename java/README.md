@@ -19,8 +19,8 @@ Status: ⬜ não iniciado · 🟡 em andamento · ✅ concluído
 | 06 | Exceções | ⬜ |
 | 07 | Generics | ⬜ |
 | 08 | Streams e lambdas | ⬜ |
-| 09 | Maven e estrutura de projeto | ⬜ |
-| 10 | Testes com JUnit | ⬜ |
+| 09 | Maven e estrutura de projeto | 🟡 |
+| 10 | Testes com JUnit | 🟡 |
 
 > Ajuste a lista conforme o curso/trilha que estiver seguindo.
 
@@ -28,7 +28,40 @@ Status: ⬜ não iniciado · 🟡 em andamento · ✅ concluído
 
 | Exercício | Tópico | Status |
 | --- | --- | --- |
-| _nenhum ainda_ | | |
+| [ex001 - par ou ímpar](./src/main/java/ParImpar.java) ([testes](./src/test/java/ParImparTest.java)) | Fundamentos | ✅ |
+
+## Estrutura
+
+```
+java/
+├── pom.xml
+└── src/
+    ├── main/java/ParImpar.java
+    └── test/java/ParImparTest.java
+```
+
+## Como compilar e rodar
+
+Com JDK 17+ instalado, a partir da pasta `java/`:
+
+```bash
+javac -encoding UTF-8 -d target/classes src/main/java/ParImpar.java
+java -cp target/classes ParImpar
+```
+
+## Testes
+
+Os testes usam JUnit 5 e Maven. A partir da raiz do repositório:
+
+```bash
+mvn -f java/pom.xml test
+```
+
+Ou, de dentro da pasta `java/`:
+
+```bash
+mvn test
+```
 
 ## Anotações
 
