@@ -9,7 +9,7 @@ independente, com seu próprio README, ordem de assuntos e progresso.
 | --- | --- | --- |
 | Python 🐍 | 1 exercício | [python/](./python) |
 | Java ☕ | 1 exercício | [java/](./java) |
-| JavaScript 🟨 | 0 exercícios | [javascript/](./javascript) |
+| JavaScript 🟨 | 1 exercício | [javascript/](./javascript) |
 
 > Atualize esta tabela (e o README da trilha) sempre que concluir um exercício.
 
@@ -22,7 +22,7 @@ independente, com seu próprio README, ordem de assuntos e progresso.
 ├── requirements-dev.txt  # dependências de desenvolvimento (pytest)
 ├── python/            # trilha Python
 ├── java/              # trilha Java (projeto Maven)
-├── javascript/        # trilha JavaScript
+├── javascript/        # trilha JavaScript (Node + Jest)
 ├── projetos/          # projetos maiores (candidatos a repo próprio)
 └── docs/              # anotações, cheatsheets, links e templates
 ```
@@ -51,6 +51,17 @@ Com JDK 17+ e Maven instalados, rode a partir da raiz do repositório:
 mvn -f java/pom.xml test
 ```
 
+### JavaScript — Jest
+
+Os exercícios em JavaScript têm testes com [Jest](https://jestjs.io/).
+Com Node.js e npm instalados, a partir da raiz do repositório:
+
+```bash
+cd javascript
+npm install
+npm test
+```
+
 ## Convenções
 
 ### Nomes
@@ -61,6 +72,8 @@ mvn -f java/pom.xml test
   snake_case: `python/ex001_par_impar.py`.
 - Em Java, o projeto segue o layout Maven: código em `java/src/main/java/` e
   testes em `java/src/test/java/`.
+- Em JavaScript, os arquivos ficam direto em `javascript/` com os testes ao
+  lado: `javascript/ex001.js` e `javascript/ex001.test.js`.
 - Exercício com vários arquivos ganha pasta própria em kebab-case:
   `python/ex002-calculadora/`.
 - Tópicos numerados na ordem de estudo:

@@ -1,0 +1,12 @@
+{
+  "name": "exercicios-javascript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trilha de estudos de JavaScript: exercicios e testes",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}

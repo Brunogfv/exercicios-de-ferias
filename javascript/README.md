@@ -17,10 +17,10 @@ Status: ⬜ não iniciado · 🟡 em andamento · ✅ concluído
 | 04 | Arrays e métodos (map, filter, reduce) | ⬜ |
 | 05 | Objetos e desestruturação | ⬜ |
 | 06 | DOM e eventos | ⬜ |
-| 07 | Assincronismo (callbacks, promises, async/await) | ⬜ |
+| 07 | Assincronismo (callbacks, promises, async/await) | 🟡 |
 | 08 | `fetch` e consumo de APIs | ⬜ |
-| 09 | Módulos e npm | ⬜ |
-| 10 | Testes | ⬜ |
+| 09 | Módulos e npm | 🟡 |
+| 10 | Testes | 🟡 |
 
 > Ajuste a lista conforme o curso/trilha que estiver seguindo.
 
@@ -28,7 +28,24 @@ Status: ⬜ não iniciado · 🟡 em andamento · ✅ concluído
 
 | Exercício | Tópico | Status |
 | --- | --- | --- |
-| _nenhum ainda_ | | |
+| [ex001 - par ou ímpar](./ex001.js) ([testes](./ex001.test.js)) | Fundamentos | ✅ |
+
+## Como rodar
+
+Com Node.js instalado, a partir da pasta `javascript/`:
+
+```bash
+node ex001.js
+```
+
+## Testes
+
+Os testes usam Jest. A partir da pasta `javascript/`:
+
+```bash
+npm install
+npm test
+```
 
 ## Anotações
 
